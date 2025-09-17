@@ -1,0 +1,754 @@
+[
+    {
+        "title": "Software Engineer",
+        "company": "TechCorp",
+        "required_skills": ["python", "flask", "sql"],
+        "sector": "Technology",
+        "location": "San Francisco",
+        "description": "Develop web applications using Python and Flask. Collaborate with cross-functional teams to build scalable solutions."
+    },
+    {
+        "title": "Data Analyst",
+        "company": "Analytix Inc.",
+        "required_skills": ["sql", "excel", "python"],
+        "sector": "Finance",
+        "location": "New York",
+        "description": "Analyze financial data using SQL and Excel. Create reports and visualizations to support business decisions."
+    },
+    {
+        "title": "Marketing Manager",
+        "company": "BrandX",
+        "required_skills": ["marketing", "seo", "content creation"],
+        "sector": "Marketing",
+        "location": "London",
+        "description": "Lead marketing campaigns and optimize SEO strategies. Manage content creation for digital platforms."
+    },
+    {
+        "title": "DevOps Engineer",
+        "company": "CloudWorks",
+        "required_skills": ["docker", "aws", "jenkins"],
+        "sector": "Technology",
+        "location": "Seattle",
+        "description": "Manage CI/CD pipelines using Docker and AWS. Ensure infrastructure reliability and scalability."
+    },
+    {
+        "title": "Financial Advisor",
+        "company": "WealthGuard",
+        "required_skills": ["finance", "excel", "risk analysis"],
+        "sector": "Finance",
+        "location": "Chicago",
+        "description": "Provide financial planning advice and perform risk analysis using Excel tools."
+    },
+    {
+        "title": "Content Writer",
+        "company": "MediaHub",
+        "required_skills": ["writing", "seo", "wordpress"],
+        "sector": "Marketing",
+        "location": "Remote",
+        "description": "Create engaging content for blogs and social media. Optimize for SEO using WordPress."
+    },
+    {
+        "title": "Project Manager",
+        "company": "InnoProjects",
+        "required_skills": ["agile", "jira", "leadership"],
+        "sector": "Technology",
+        "location": "Austin",
+        "description": "Oversee tech projects using Agile methodologies and Jira. Lead teams to deliver on time."
+    },
+    {
+        "title": "Backend Developer",
+        "company": "Nexlify",
+        "required_skills": ["node.js", "express", "mongodb"],
+        "sector": "Technology",
+        "location": "Boston",
+        "description": "Build and maintain backend services using Node.js and MongoDB for scalable applications."
+    },
+    {
+        "title": "UX Designer",
+        "company": "DesignFlow",
+        "required_skills": ["figma", "ui/ux", "prototyping"],
+        "sector": "Design",
+        "location": "Los Angeles",
+        "description": "Create user-friendly interfaces and prototypes using Figma for web and mobile applications."
+    },
+    {
+        "title": "Cybersecurity Analyst",
+        "company": "SecureNet",
+        "required_skills": ["cybersecurity", "penetration testing", "firewalls"],
+        "sector": "Technology",
+        "location": "Washington D.C.",
+        "description": "Conduct security assessments and penetration tests to protect company infrastructure."
+    },
+    {
+        "title": "HR Specialist",
+        "company": "PeopleFirst",
+        "required_skills": ["recruitment", "hr management", "communication"],
+        "sector": "Human Resources",
+        "location": "Atlanta",
+        "description": "Manage recruitment processes and employee relations to support organizational growth."
+    },
+    {
+        "title": "Product Manager",
+        "company": "Innovatech",
+        "required_skills": ["product management", "agile", "stakeholder management"],
+        "sector": "Technology",
+        "location": "San Diego",
+        "description": "Lead product development cycles and coordinate with stakeholders using Agile methodologies."
+    },
+    {
+        "title": "Graphic Designer",
+        "company": "CreativeMinds",
+        "required_skills": ["photoshop", "illustrator", "branding"],
+        "sector": "Design",
+        "location": "Miami",
+        "description": "Design visual content for branding and marketing using Adobe Photoshop and Illustrator."
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "AIWorks",
+        "required_skills": ["python", "tensorflow", "machine learning"],
+        "sector": "Technology",
+        "location": "Palo Alto",
+        "description": "Develop machine learning models using TensorFlow for innovative AI solutions."
+    },
+    {
+        "title": "Sales Executive",
+        "company": "GrowEasy",
+        "required_skills": ["sales", "crm", "negotiation"],
+        "sector": "Sales",
+        "location": "Dallas",
+        "description": "Drive sales growth through effective CRM strategies and client negotiations."
+    },
+    {
+        "title": "Business Analyst",
+        "company": "StratEdge",
+        "required_skills": ["sql", "data analysis", "business intelligence"],
+        "sector": "Finance",
+        "location": "Houston",
+        "description": "Analyze business processes and data to provide actionable insights using SQL."
+    },
+    {
+        "title": "Content Strategist",
+        "company": "StoryBoard",
+        "required_skills": ["content strategy", "seo", "analytics"],
+        "sector": "Marketing",
+        "location": "Toronto",
+        "description": "Develop content strategies to boost engagement and optimize for SEO."
+    },
+    {
+        "title": "Cloud Architect",
+        "company": "SkyNet",
+        "required_skills": ["aws", "azure", "cloud architecture"],
+        "sector": "Technology",
+        "location": "Denver",
+        "description": "Design cloud solutions using AWS and Azure for enterprise applications."
+    },
+    {
+        "title": "Customer Support Lead",
+        "company": "CarePlus",
+        "required_skills": ["customer service", "communication", "zendesk"],
+        "sector": "Customer Support",
+        "location": "Phoenix",
+        "description": "Lead customer support teams using Zendesk to ensure excellent service."
+    },
+    {
+        "title": "Frontend Developer",
+        "company": "Webify",
+        "required_skills": ["react", "javascript", "css"],
+        "sector": "Technology",
+        "location": "Portland",
+        "description": "Build responsive web interfaces using React and modern JavaScript."
+    },
+    {
+        "title": "Accountant",
+        "company": "BalancePro",
+        "required_skills": ["accounting", "excel", "quickbooks"],
+        "sector": "Finance",
+        "location": "Philadelphia",
+        "description": "Manage financial records and reports using Excel and QuickBooks."
+    },
+    {
+        "title": "SEO Specialist",
+        "company": "RankUp",
+        "required_skills": ["seo", "google analytics", "keyword research"],
+        "sector": "Marketing",
+        "location": "Remote",
+        "description": "Optimize websites for search engines using Google Analytics and keyword strategies."
+    },
+    {
+        "title": "Network Engineer",
+        "company": "ConnectSphere",
+        "required_skills": ["cisco", "networking", "troubleshooting"],
+        "sector": "Technology",
+        "location": "Raleigh",
+        "description": "Maintain and troubleshoot network infrastructure using Cisco technologies."
+    },
+    {
+        "title": "Operations Manager",
+        "company": "SmoothOps",
+        "required_skills": ["operations", "leadership", "process optimization"],
+        "sector": "Operations",
+        "location": "Charlotte",
+        "description": "Oversee operational processes and lead teams to improve efficiency."
+    },
+    {
+        "title": "Mobile Developer",
+        "company": "AppVibe",
+        "required_skills": ["flutter", "dart", "mobile development"],
+        "sector": "Technology",
+        "location": "Orlando",
+        "description": "Develop cross-platform mobile apps using Flutter and Dart."
+    },
+    {
+        "title": "Data Scientist",
+        "company": "InsightAI",
+        "required_skills": ["python", "r", "data science"],
+        "sector": "Technology",
+        "location": "San Jose",
+        "description": "Analyze complex datasets using Python and R to drive business insights."
+    },
+    {
+        "title": "Digital Marketing Specialist",
+        "company": "GrowDigital",
+        "required_skills": ["digital marketing", "social media", "ppc"],
+        "sector": "Marketing",
+        "location": "Vancouver",
+        "description": "Manage digital marketing campaigns, including PPC and social media."
+    },
+    {
+        "title": "Database Administrator",
+        "company": "DataCore",
+        "required_skills": ["sql", "mysql", "database management"],
+        "sector": "Technology",
+        "location": "Minneapolis",
+        "description": "Administer and optimize MySQL databases for enterprise applications."
+    },
+    {
+        "title": "UI Designer",
+        "company": "PixelCraft",
+        "required_skills": ["figma", "ui design", "adobe xd"],
+        "sector": "Design",
+        "location": "Austin",
+        "description": "Design intuitive user interfaces using Figma and Adobe XD."
+    },
+    {
+        "title": "IT Support Specialist",
+        "company": "TechAid",
+        "required_skills": ["troubleshooting", "windows", "linux"],
+        "sector": "Technology",
+        "location": "Columbus",
+        "description": "Provide IT support for Windows and Linux systems, resolving technical issues."
+    },
+    {
+        "title": "Recruitment Consultant",
+        "company": "TalentScout",
+        "required_skills": ["recruitment", "communication", "hr"],
+        "sector": "Human Resources",
+        "location": "San Antonio",
+        "description": "Source and place candidates for various roles, focusing on client needs."
+    },
+    {
+        "title": "Full Stack Developer",
+        "company": "CodeZap",
+        "required_skills": ["javascript", "python", "react"],
+        "sector": "Technology",
+        "location": "Remote",
+        "description": "Develop full-stack web applications using JavaScript, Python, and React."
+    },
+    {
+        "title": "Risk Analyst",
+        "company": "SafeGuard",
+        "required_skills": ["risk analysis", "excel", "statistics"],
+        "sector": "Finance",
+        "location": "Baltimore",
+        "description": "Assess financial risks using Excel and statistical methods."
+    },
+    {
+        "title": "Social Media Manager",
+        "company": "BuzzVibe",
+        "required_skills": ["social media", "content creation", "analytics"],
+        "sector": "Marketing",
+        "location": "Seattle",
+        "description": "Manage social media accounts and analyze engagement metrics."
+    },
+    {
+        "title": "Systems Analyst",
+        "company": "TechSys",
+        "required_skills": ["systems analysis", "sql", "business analysis"],
+        "sector": "Technology",
+        "location": "Kansas City",
+        "description": "Analyze and improve IT systems using SQL and business analysis."
+    },
+    {
+        "title": "Event Planner",
+        "company": "EventPro",
+        "required_skills": ["event planning", "communication", "budgeting"],
+        "sector": "Events",
+        "location": "Las Vegas",
+        "description": "Plan and execute corporate and private events within budget."
+    },
+    {
+        "title": "AI Researcher",
+        "company": "FutureAI",
+        "required_skills": ["machine learning", "python", "research"],
+        "sector": "Technology",
+        "location": "Cambridge",
+        "description": "Conduct research in AI and machine learning using Python."
+    },
+    {
+        "title": "Compliance Officer",
+        "company": "Regulix",
+        "required_skills": ["compliance", "legal", "audit"],
+        "sector": "Finance",
+        "location": "Miami",
+        "description": "Ensure regulatory compliance through audits and legal reviews."
+    },
+    {
+        "title": "Web Developer",
+        "company": "SiteForge",
+        "required_skills": ["html", "css", "javascript"],
+        "sector": "Technology",
+        "location": "Phoenix",
+        "description": "Build and maintain websites using HTML, CSS, and JavaScript."
+    },
+    {
+        "title": "Technical Writer",
+        "company": "DocuTech",
+        "required_skills": ["writing", "technical documentation", "markdown"],
+        "sector": "Technology",
+        "location": "Remote",
+        "description": "Create technical documentation and user guides using Markdown."
+    },
+    {
+        "title": "Logistics Coordinator",
+        "company": "MoveEasy",
+        "required_skills": ["logistics", "supply chain", "coordination"],
+        "sector": "Operations",
+        "location": "Memphis",
+        "description": "Coordinate logistics and supply chain operations for timely deliveries."
+    },
+    {
+        "title": "QA Engineer",
+        "company": "TestRight",
+        "required_skills": ["testing", "selenium", "automation"],
+        "sector": "Technology",
+        "location": "Raleigh",
+        "description": "Perform automated testing using Selenium to ensure software quality."
+    },
+    {
+        "title": "Investment Analyst",
+        "company": "GrowWealth",
+        "required_skills": ["finance", "excel", "market analysis"],
+        "sector": "Finance",
+        "location": "New York",
+        "description": "Analyze investment opportunities using Excel and market data."
+    },
+    {
+        "title": "Brand Manager",
+        "company": "BrandVibe",
+        "required_skills": ["branding", "marketing", "strategy"],
+        "sector": "Marketing",
+        "location": "Los Angeles",
+        "description": "Develop and execute branding strategies for market growth."
+    },
+    {
+        "title": "Data Engineer",
+        "company": "DataFlow",
+        "required_skills": ["python", "sql", "etl"],
+        "sector": "Technology",
+        "location": "Chicago",
+        "description": "Build ETL pipelines using Python and SQL for data integration."
+    },
+    {
+        "title": "Customer Success Manager",
+        "company": "ClientCare",
+        "required_skills": ["customer success", "communication", "crm"],
+        "sector": "Customer Support",
+        "location": "Denver",
+        "description": "Ensure client satisfaction through effective CRM strategies."
+    },
+    {
+        "title": "Blockchain Developer",
+        "company": "ChainWorks",
+        "required_skills": ["blockchain", "solidity", "ethereum"],
+        "sector": "Technology",
+        "location": "San Francisco",
+        "description": "Develop decentralized applications using Solidity and Ethereum."
+    },
+    {
+        "title": "Payroll Specialist",
+        "company": "PayEasy",
+        "required_skills": ["payroll", "excel", "hr"],
+        "sector": "Human Resources",
+        "location": "Atlanta",
+        "description": "Manage payroll processes using Excel and HR systems."
+    },
+    {
+        "title": "AR/VR Developer",
+        "company": "VirtuaLab",
+        "required_skills": ["unity", "c#", "ar/vr"],
+        "sector": "Technology",
+        "location": "Boston",
+        "description": "Create immersive AR/VR experiences using Unity and C#."
+    },
+    {
+        "title": "Market Research Analyst",
+        "company": "TrendSpot",
+        "required_skills": ["market research", "statistics", "survey design"],
+        "sector": "Marketing",
+        "location": "Toronto",
+        "description": "Conduct market research and design surveys to identify trends."
+    },
+    {
+        "title": "Site Reliability Engineer",
+        "company": "StableSys",
+        "required_skills": ["linux", "aws", "monitoring"],
+        "sector": "Technology",
+        "location": "Seattle",
+        "description": "Ensure system reliability through monitoring and AWS expertise."
+    },
+    {
+        "title": "Training Coordinator",
+        "company": "LearnEasy",
+        "required_skills": ["training", "communication", "organization"],
+        "sector": "Human Resources",
+        "location": "San Diego",
+        "description": "Coordinate employee training programs and workshops."
+    },
+    {
+        "title": "Motion Graphics Designer",
+        "company": "MoveVisuals",
+        "required_skills": ["after effects", "animation", "design"],
+        "sector": "Design",
+        "location": "Los Angeles",
+        "description": "Create motion graphics and animations using After Effects."
+    },
+    {
+        "title": "Supply Chain Analyst",
+        "company": "FlowChain",
+        "required_skills": ["supply chain", "excel", "data analysis"],
+        "sector": "Operations",
+        "location": "Houston",
+        "description": "Analyze supply chain data to optimize logistics and operations."
+    },
+    {
+        "title": "Embedded Systems Engineer",
+        "company": "TechCore",
+        "required_skills": ["c++", "embedded systems", "iot"],
+        "sector": "Technology",
+        "location": "San Jose",
+        "description": "Develop embedded systems for IoT applications using C++."
+    },
+    {
+        "title": "Copywriter",
+        "company": "WordCraft",
+        "required_skills": ["writing", "copywriting", "marketing"],
+        "sector": "Marketing",
+        "location": "Remote",
+        "description": "Write compelling copy for marketing campaigns and advertisements."
+    },
+    {
+        "title": "Network Administrator",
+        "company": "NetSecure",
+        "required_skills": ["networking", "cisco", "security"],
+        "sector": "Technology",
+        "location": "Dallas",
+        "description": "Administer and secure network infrastructure using Cisco technologies."
+    },
+    {
+        "title": "Financial Planner",
+        "company": "PlanWise",
+        "required_skills": ["finance", "planning", "excel"],
+        "sector": "Finance",
+        "location": "Chicago",
+        "description": "Develop financial plans for clients using Excel and financial tools."
+    },
+    {
+        "title": "Game Developer",
+        "company": "PlayVerse",
+        "required_skills": ["unity", "c#", "game development"],
+        "sector": "Technology",
+        "location": "Austin",
+        "description": "Develop engaging games using Unity and C#."
+    },
+    {
+        "title": "E-commerce Specialist",
+        "company": "ShopTrend",
+        "required_skills": ["e-commerce", "shopify", "marketing"],
+        "sector": "Marketing",
+        "location": "Miami",
+        "description": "Manage e-commerce platforms like Shopify and drive sales."
+    },
+    {
+        "title": "Security Engineer",
+        "company": "SafeTech",
+        "required_skills": ["cybersecurity", "penetration testing", "linux"],
+        "sector": "Technology",
+        "location": "San Francisco",
+        "description": "Implement security measures and conduct penetration testing."
+    },
+    {
+        "title": "Operations Analyst",
+        "company": "OptiFlow",
+        "required_skills": ["data analysis", "excel", "process improvement"],
+        "sector": "Operations",
+        "location": "Charlotte",
+        "description": "Analyze operational data to improve processes using Excel."
+    },
+    {
+        "title": "Mobile UI Designer",
+        "company": "AppDesign",
+        "required_skills": ["ui design", "figma", "mobile"],
+        "sector": "Design",
+        "location": "Boston",
+        "description": "Design mobile app interfaces using Figma."
+    },
+    {
+        "title": "CRM Specialist",
+        "company": "ClientSync",
+        "required_skills": ["crm", "salesforce", "customer relations"],
+        "sector": "Customer Support",
+        "location": "Denver",
+        "description": "Manage customer relationships using Salesforce CRM."
+    },
+    {
+        "title": "Backend Engineer",
+        "company": "CoreTech",
+        "required_skills": ["python", "django", "sql"],
+        "sector": "Technology",
+        "location": "Seattle",
+        "description": "Develop backend systems using Django and SQL."
+    },
+    {
+        "title": "Tax Consultant",
+        "company": "TaxPro",
+        "required_skills": ["taxation", "excel", "accounting"],
+        "sector": "Finance",
+        "location": "New York",
+        "description": "Provide tax consulting services using Excel and accounting tools."
+    },
+    {
+        "title": "Video Editor",
+        "company": "ClipWorks",
+        "required_skills": ["premiere pro", "video editing", "after effects"],
+        "sector": "Design",
+        "location": "Los Angeles",
+        "description": "Edit videos for marketing and media using Premiere Pro."
+    },
+    {
+        "title": "DevSecOps Engineer",
+        "company": "SecureCloud",
+        "required_skills": ["devops", "security", "aws"],
+        "sector": "Technology",
+        "location": "San Francisco",
+        "description": "Integrate security into DevOps pipelines using AWS."
+    },
+    {
+        "title": "Marketing Analyst",
+        "company": "TrendTrack",
+        "required_skills": ["analytics", "marketing", "google analytics"],
+        "sector": "Marketing",
+        "location": "Toronto",
+        "description": "Analyze marketing data using Google Analytics to optimize campaigns."
+    },
+    {
+        "title": "Cloud Engineer",
+        "company": "CloudPeak",
+        "required_skills": ["aws", "terraform", "cloud"],
+        "sector": "Technology",
+        "location": "Austin",
+        "description": "Deploy and manage cloud infrastructure using AWS and Terraform."
+    },
+    {
+        "title": "HR Manager",
+        "company": "TeamGrow",
+        "required_skills": ["hr", "leadership", "recruitment"],
+        "sector": "Human Resources",
+        "location": "Chicago",
+        "description": "Lead HR initiatives and manage recruitment processes."
+    },
+    {
+        "title": "Product Designer",
+        "company": "InnovateDesign",
+        "required_skills": ["ui/ux", "figma", "prototyping"],
+        "sector": "Design",
+        "location": "San Francisco",
+        "description": "Design product interfaces and prototypes using Figma."
+    },
+    {
+        "title": "Data Visualization Specialist",
+        "company": "ChartWise",
+        "required_skills": ["tableau", "data visualization", "sql"],
+        "sector": "Technology",
+        "location": "New York",
+        "description": "Create data visualizations using Tableau and SQL."
+    },
+    {
+        "title": "Sales Manager",
+        "company": "GrowFast",
+        "required_skills": ["sales", "leadership", "crm"],
+        "sector": "Sales",
+        "location": "Dallas",
+        "description": "Lead sales teams and manage CRM systems for growth."
+    },
+    {
+        "title": "Technical Support Engineer",
+        "company": "TechHelp",
+        "required_skills": ["troubleshooting", "customer support", "linux"],
+        "sector": "Technology",
+        "location": "Remote",
+        "description": "Provide technical support for software and systems."
+    },
+    {
+        "title": "Content Marketing Manager",
+        "company": "StoryVibe",
+        "required_skills": ["content marketing", "seo", "writing"],
+        "sector": "Marketing",
+        "location": "Seattle",
+        "description": "Lead content marketing strategies and optimize for SEO."
+    },
+    {
+        "title": "Firmware Engineer",
+        "company": "HardTech",
+        "required_skills": ["c", "firmware", "embedded systems"],
+        "sector": "Technology",
+        "location": "San Jose",
+        "description": "Develop firmware for embedded systems using C."
+    },
+    {
+        "title": "Financial Analyst",
+        "company": "MoneyWise",
+        "required_skills": ["finance", "excel", "data analysis"],
+        "sector": "Finance",
+        "location": "Boston",
+        "description": "Analyze financial data to support strategic decisions."
+    },
+    {
+        "title": "UX Researcher",
+        "company": "UserFocus",
+        "required_skills": ["ux research", "user testing", "analytics"],
+        "sector": "Design",
+        "location": "San Francisco",
+        "description": "Conduct user research and testing to improve UX."
+    },
+    {
+        "title": "IT Project Manager",
+        "company": "TechPlan",
+        "required_skills": ["project management", "agile", "it"],
+        "sector": "Technology",
+        "location": "Austin",
+        "description": "Manage IT projects using Agile methodologies."
+    },
+    {
+        "title": "Digital Strategist",
+        "company": "GrowOnline",
+        "required_skills": ["digital strategy", "marketing", "analytics"],
+        "sector": "Marketing",
+        "location": "Toronto",
+        "description": "Develop digital strategies to enhance online presence."
+    },
+    {
+        "title": "Systems Engineer",
+        "company": "InfraTech",
+        "required_skills": ["linux", "windows", "systems engineering"],
+        "sector": "Technology",
+        "location": "Denver",
+        "description": "Design and maintain IT systems for enterprise use."
+    },
+    {
+        "title": "Payroll Manager",
+        "company": "PayRight",
+        "required_skills": ["payroll", "hr", "excel"],
+        "sector": "Human Resources",
+        "location": "Chicago",
+        "description": "Oversee payroll operations using HR systems and Excel."
+    },
+    {
+        "title": "Animation Designer",
+        "company": "AnimeWorks",
+        "required_skills": ["animation", "after effects", "design"],
+        "sector": "Design",
+        "location": "Los Angeles",
+        "description": "Create animations for media using After Effects."
+    },
+    {
+        "title": "Business Development Manager",
+        "company": "GrowNow",
+        "required_skills": ["business development", "sales", "negotiation"],
+        "sector": "Sales",
+        "location": "New York",
+        "description": "Drive business growth through strategic partnerships."
+    },
+    {
+        "title": "DevOps Architect",
+        "company": "CloudCore",
+        "required_skills": ["devops", "kubernetes", "aws"],
+        "sector": "Technology",
+        "location": "Seattle",
+        "description": "Design DevOps architectures using Kubernetes and AWS."
+    },
+    {
+        "title": "Marketing Coordinator",
+        "company": "PromoVibe",
+        "required_skills": ["marketing", "event planning", "social media"],
+        "sector": "Marketing",
+        "location": "Miami",
+        "description": "Coordinate marketing campaigns and events."
+    },
+    {
+        "title": "Software Architect",
+        "company": "CodeStructure",
+        "required_skills": ["software architecture", "java", "cloud"],
+        "sector": "Technology",
+        "location": "San Francisco",
+        "description": "Design scalable software architectures using Java and cloud technologies."
+    },
+    {
+        "title": "Risk Manager",
+        "company": "SafePlan",
+        "required_skills": ["risk management", "finance", "analytics"],
+        "sector": "Finance",
+        "location": "Chicago",
+        "description": "Manage financial risks using analytics and planning."
+    },
+    {
+        "title": "Web Designer",
+        "company": "SiteCraft",
+        "required_skills": ["web design", "figma", "css"],
+        "sector": "Design",
+        "location": "Austin",
+        "description": "Design responsive websites using Figma and CSS."
+    },
+    {
+        "title": "Customer Support Specialist",
+        "company": "HelpNow",
+        "required_skills": ["customer support", "communication", "zendesk"],
+        "sector": "Customer Support",
+        "location": "Remote",
+        "description": "Provide excellent customer support using Zendesk."
+    },
+    {
+        "title": "AI Engineer",
+        "company": "SmartTech",
+        "required_skills": ["machine learning", "python", "tensorflow"],
+        "sector": "Technology",
+        "location": "Palo Alto",
+        "description": "Develop AI models using Python and TensorFlow."
+    },
+    {
+        "title": "Logistics Manager",
+        "company": "MoveSmart",
+        "required_skills": ["logistics", "supply chain", "management"],
+        "sector": "Operations",
+        "location": "Houston",
+        "description": "Manage logistics and supply chain operations."
+    },
+    {
+        "title": "Technical Trainer",
+        "company": "SkillUp",
+        "required_skills": ["training", "technical writing", "communication"],
+        "sector": "Technology",
+        "location": "Boston",
+        "description": "Deliver technical training programs for employees."
+    }
+]
